@@ -1,0 +1,25 @@
+regiao,cenario,peso_habitacao_pct
+Portugal,Com renda subjetiva,39.3
+Norte,Com renda subjetiva,36.9
+Centro,Com renda subjetiva,37.9
+A.M. Lisboa,Com renda subjetiva,43.8
+Alentejo,Com renda subjetiva,33.4
+Algarve,Com renda subjetiva,38.8
+R.A. Açores,Com renda subjetiva,39.2
+R.A. Madeira,Com renda subjetiva,39.7
+Portugal,Com renda imputada,34.0514498681938
+Norte,Com renda imputada,31.523667257959108
+Centro,Com renda imputada,34.43705463182898
+A.M. Lisboa,Com renda imputada,36.86759058273501
+Alentejo,Com renda imputada,31.110250701771367
+Algarve,Com renda imputada,35.11871174964191
+R.A. Açores,Com renda imputada,35.563072893932784
+R.A. Madeira,Com renda imputada,32.824051256776734
+Portugal,Sem renda subjetiva,16.42186509993664
+Norte,Sem renda subjetiva,16.296718972895864
+Centro,Sem renda subjetiva,15.095964566929133
+A.M. Lisboa,Sem renda subjetiva,18.014745744334814
+Alentejo,Sem renda subjetiva,14.602831773458123
+Algarve,Sem renda subjetiva,15.838072180620461
+R.A. Açores,Sem renda subjetiva,16.68430335097002
+R.A. Madeira,Sem renda subjetiva,15.194126431060228
