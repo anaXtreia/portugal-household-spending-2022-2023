@@ -10,6 +10,14 @@ Como se distribui a despesa das famílias portuguesas e como varia entre regiõe
 - A habitação representa 39,3% da despesa com a renda subjetiva estimada pelas famílias, 34,1% com a renda imputada pelo modelo do INE e 16,4% quando se subtrai a renda subjetiva à despesa de habitação e à despesa total.
 - No quinto quintil, a alimentação pesa menos no orçamento do que no primeiro (9,8% face a 15,8%), embora a despesa anual média com alimentação seja superior (3 442 € face a 2 571 €).
 
+## Dashboard em Power BI
+
+O dashboard compara a despesa das famílias por categoria e quintil de rendimento e mostra como três formas de tratar a renda alteram o peso da habitação na despesa total por região.
+
+![Dashboard Power BI da despesa das famílias em Portugal por categoria, região e quintil de rendimento](images/power-bi-dashboard.png)
+
+O [notebook de análise exploratória](notebooks/02_analise_exploratoria.ipynb) exporta os [dados dos cenários de habitação](data/processed/habitacao_por_cenario.csv) usados no gráfico regional. O [tema do Power BI](powerbi/theme.json) contém a paleta e a tipografia do relatório.
+
 ## Como reproduzir a análise
 
 A execução foi verificada com Python 3.13 e SQLite 3.50. A consulta SQL de habitação requer SQLite 3.30 ou posterior, através do módulo `sqlite3` do Python.
