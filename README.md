@@ -10,6 +10,14 @@ How do households in Portugal spend their money, and how does spending vary by r
 - Housing accounts for 39.3% of expenditure using households’ own rental estimates, 34.1% using INE’s model-based imputed rents, and 16.4% when households’ rental estimates are subtracted from both housing and total expenditure.
 - Food accounts for a smaller share of spending in the highest income quintile than in the lowest (9.8% versus 15.8%), even though average annual food spending is higher (€3,442 versus €2,571).
 
+## Power BI dashboard
+
+The dashboard compares household spending by category and income quintile and shows how three approaches to valuing rent affect housing’s share of total expenditure across regions.
+
+![Power BI dashboard of household spending in Portugal by category, region and income quintile](images/power-bi-dashboard.png)
+
+The [exploratory notebook](notebooks/02_analise_exploratoria.ipynb) exports the [housing scenario data](data/processed/habitacao_por_cenario.csv) used in the regional chart. The [Power BI theme](powerbi/theme.json) contains the report’s colour palette and typography.
+
 ## Reproduce the analysis
 
 The notebooks are written in Portuguese. The analysis was verified with Python 3.13 and SQLite 3.50. The housing query requires SQLite 3.30 or later through Python’s built-in `sqlite3` module.
