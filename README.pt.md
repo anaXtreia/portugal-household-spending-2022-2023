@@ -4,6 +4,8 @@
 
 Como se distribui a despesa das famílias portuguesas e como varia entre regiões e níveis de rendimento? O projeto analisa a despesa anual média por agregado com dados do [Inquérito às Despesas das Famílias 2022/2023 do INE](https://ine.pt/xurl/pub/439486878).
 
+**Ferramentas:** Python · pandas · NumPy · Matplotlib · SQL (SQLite) · Power BI · Power Query
+
 ## Principais resultados
 
 - Habitação (39,3%), alimentação (12,9%) e transportes (12,1%) somam 64,3% da despesa média nacional.
@@ -15,6 +17,11 @@ Como se distribui a despesa das famílias portuguesas e como varia entre regiõe
 O dashboard compara a despesa das famílias por categoria e quintil de rendimento e mostra como três formas de tratar a renda alteram o peso da habitação na despesa total por região.
 
 ![Dashboard Power BI da despesa das famílias em Portugal por categoria, região e quintil de rendimento](images/power-bi-dashboard.png)
+[Descarregar relatório Power BI (.pbix)](powerbi/portugal-household-spending.pbix) · [Consultar PDF](powerbi/portugal-household-spending.pdf)
+
+O relatório utiliza ficheiros CSV disponíveis publicamente neste
+repositório. Abre-o no Power BI Desktop para explorar o dashboard
+interativo e atualizar os dados.
 
 O [notebook de análise exploratória](notebooks/02_analise_exploratoria.ipynb) exporta os [dados dos cenários de habitação](data/processed/habitacao_por_cenario.csv) usados no gráfico regional. O [tema do Power BI](powerbi/theme.json) contém a paleta e a tipografia do relatório.
 
@@ -22,7 +29,9 @@ O [notebook de análise exploratória](notebooks/02_analise_exploratoria.ipynb) 
 
 A execução foi verificada com Python 3.13 e SQLite 3.50. A consulta SQL de habitação requer SQLite 3.30 ou posterior, através do módulo `sqlite3` do Python.
 
-A partir da raiz do repositório, em macOS ou Linux:
+Na raiz do repositório, executa os comandos correspondentes ao teu sistema operativo.
+
+### macOS / Linux
 
 ```bash
 python3 -m venv .venv
@@ -31,6 +40,18 @@ python -m pip install jupyterlab numpy pandas matplotlib openpyxl
 cd notebooks
 jupyter lab
 ```
+
+### Windows (PowerShell)
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install jupyterlab numpy pandas matplotlib openpyxl
+cd notebooks
+jupyter lab
+```
+
+### Executar os notebooks
 
 Executa todas as células de cada notebook pela ordem abaixo, com a pasta `notebooks/` como diretório de trabalho do kernel.
 

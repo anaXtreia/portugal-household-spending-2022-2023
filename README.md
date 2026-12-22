@@ -4,6 +4,8 @@ English · [Português](README.pt.md)
 
 How do households in Portugal spend their money, and how does spending vary by region and income? This project analyses average annual expenditure per household using the [2022/2023 Household Budget Survey from Statistics Portugal (INE)](https://ine.pt/xurl/pub/439486878).
 
+**Tools:** Python · pandas · NumPy · Matplotlib · SQL (SQLite) · Power BI · Power Query
+
 ## Key findings
 
 - Housing (39.3%), food (12.9%) and transport (12.1%) account for 64.3% of average household expenditure nationwide.
@@ -15,6 +17,11 @@ How do households in Portugal spend their money, and how does spending vary by r
 The dashboard compares household spending by category and income quintile and shows how three approaches to valuing rent affect housing’s share of total expenditure across regions.
 
 ![Power BI dashboard of household spending in Portugal by category, region and income quintile](images/power-bi-dashboard.png)
+[Download Power BI report (.pbix)](powerbi/portugal-household-spending.pbix) · [View PDF](powerbi/portugal-household-spending.pdf)
+
+The report uses publicly available CSV files hosted in this
+repository. Open it in Power BI Desktop to explore the
+interactive dashboard and refresh the data.
 
 The [exploratory notebook](notebooks/02_analise_exploratoria.ipynb) exports the [housing scenario data](data/processed/habitacao_por_cenario.csv) used in the regional chart. The [Power BI theme](powerbi/theme.json) contains the report’s colour palette and typography.
 
@@ -22,7 +29,9 @@ The [exploratory notebook](notebooks/02_analise_exploratoria.ipynb) exports the 
 
 The notebooks are written in Portuguese. The analysis was verified with Python 3.13 and SQLite 3.50. The housing query requires SQLite 3.30 or later through Python’s built-in `sqlite3` module.
 
-On macOS or Linux, run the following from the repository root.
+From the repository root, run the commands for your operating system.
+
+### macOS / Linux
 
 ```bash
 python3 -m venv .venv
@@ -31,6 +40,18 @@ python -m pip install jupyterlab numpy pandas matplotlib openpyxl
 cd notebooks
 jupyter lab
 ```
+
+### Windows (PowerShell)
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install jupyterlab numpy pandas matplotlib openpyxl
+cd notebooks
+jupyter lab
+```
+
+### Run the notebooks
 
 Run all cells in each notebook in the order below, with `notebooks/` as the kernel’s working directory.
 
